@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "products": [
+    {
+      "id": "annual_tier_plan_id",
+      "type": "Auto-Renewable Subscription",
+      "displayName": "Focus Pro (Annual)",
+      "referenceName": "Focus Pro Annual",
+      "subscriptionGroup": "pro_group",
+      "familyShareable": false,
+      "prices": [
+        {
+          "currency": "USD",
+          "value": 29.99
+        }
+      ],
+      "subscription": {
+        "duration": "P1Y",
+        "introductoryOffer": {
+          "mode": "free",
+          "duration": "P7D"
+        },
+        "subscriptionLevels": [
+          {
+            "level": 1,
+            "duration": "P1Y"
+          }
+        ]
+      }
+    }
+  ],
+  "subscriptionGroups": [
+    {
+      "id": "pro_group",
+      "displayName": "Pro Group"
+    }
+  ]
+}
